@@ -1,7 +1,7 @@
 {
-  "name": "cisco-innovation",
+  "name": "observability-migration-agent",
   "interface": {
-    "displayName": "Cisco Innovation"
+    "displayName": "Observability Migration Agent"
   },
   "plugins": [
     {

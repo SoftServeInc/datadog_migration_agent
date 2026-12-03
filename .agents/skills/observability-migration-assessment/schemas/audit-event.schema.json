@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:cisco-innovation:observability:audit-event:1.0",
+  "$id": "urn:observability-migration-agent:observability:audit-event:1.0",
   "title": "Privacy-safe local audit event",
   "type": "object",
   "additionalProperties": false,

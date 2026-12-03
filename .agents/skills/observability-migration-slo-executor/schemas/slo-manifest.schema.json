@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cisco-innovation.local/schemas/slo-manifest.schema.json",
+  "$id": "https://observability-migration-agent.local/schemas/slo-manifest.schema.json",
   "title": "Create-only SLO manifest",
   "type": "object",
   "additionalProperties": false,

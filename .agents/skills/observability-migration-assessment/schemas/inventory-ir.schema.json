@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:cisco-innovation:observability:inventory-ir:1.0",
+  "$id": "urn:observability-migration-agent:observability:inventory-ir:1.0",
   "title": "Privacy-safe observability inventory IR",
   "type": "object",
   "additionalProperties": false,

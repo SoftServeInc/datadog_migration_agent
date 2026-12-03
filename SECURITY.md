@@ -41,7 +41,7 @@ The security design is documented in:
 - [docs/security/SECURITY-PRIVACY.md](docs/security/SECURITY-PRIVACY.md) - data
   classification, credential handling, approvals, network and filesystem controls,
   prompt-injection controls.
-- [docs/security/cisco-innovation-threat-model.md](docs/security/cisco-innovation-threat-model.md) -
+- [docs/security/observability-migration-agent-threat-model.md](docs/security/observability-migration-agent-threat-model.md) -
   assets, trust boundaries, attacker model, abuse paths.
 
 Key points for users:

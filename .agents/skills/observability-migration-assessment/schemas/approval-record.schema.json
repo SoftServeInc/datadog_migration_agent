@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:cisco-innovation:observability:approval-record:1.0",
+  "$id": "urn:observability-migration-agent:observability:approval-record:1.0",
   "title": "Local approval record",
   "type": "object",
   "required": ["schema_version", "approval_id", "session_id", "actor_role", "approval_hash", "external_mutations_authorized"],

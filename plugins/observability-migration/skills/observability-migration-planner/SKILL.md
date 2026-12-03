@@ -19,7 +19,7 @@ Generate a standalone plan:
 python3 .agents/skills/observability-migration-assessment/scripts/migration_assessment.py \
   plan \
   --input <discovery-report.json> \
-  --output /tmp/cisco-migration-plan/dry-run-plan.json \
+  --output /tmp/observability-migration-agent-plan/dry-run-plan.json \
   --strategy safe_staged
 ```
 

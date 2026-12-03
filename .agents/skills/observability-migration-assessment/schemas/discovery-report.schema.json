@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:cisco-innovation:observability:discovery-report:1.0",
+  "$id": "urn:observability-migration-agent:observability:discovery-report:1.0",
   "title": "Sanitized observability discovery assessment",
   "type": "object",
   "required": ["schema_version", "source_platform", "target", "summary", "inventory_summary", "hygiene_summary", "dependency_graph", "actions", "strategies", "recommended_waves", "risk_observations", "limitations", "next_action", "safety", "assessment_hash"],

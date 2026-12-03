@@ -116,7 +116,7 @@ rollback.
 ## Local validation
 
 ```bash
-PYTHONPYCACHEPREFIX=/tmp/cisco-innovation-pycache \
+PYTHONPYCACHEPREFIX=/tmp/observability-migration-agent-pycache \
   python3 -m unittest discover -s tests -v
 ```
 

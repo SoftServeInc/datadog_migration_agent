@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cisco-innovation.local/schemas/execution-checkpoint.schema.json",
+  "$id": "https://observability-migration-agent.local/schemas/execution-checkpoint.schema.json",
   "title": "Splunk migration execution checkpoint",
   "type": "object",
   "additionalProperties": false,

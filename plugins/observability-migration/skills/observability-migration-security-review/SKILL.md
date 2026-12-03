@@ -23,6 +23,6 @@ Perform a read-only, evidence-backed review of the migration workflow or sanitiz
   only session-owned creates in reverse dependency order, restores updates, never deletes reused
   resources, and requires an explicit destructive request.
 
-Use `docs/security/cisco-innovation-threat-model.md` as the current threat baseline. Distinguish existing controls, confirmed gaps, conditional future risks, and false positives. Do not claim compliance; map only concrete technical evidence relevant to privacy, GDPR, or SOC 2 programs.
+Use `docs/security/observability-migration-agent-threat-model.md` as the current threat baseline. Distinguish existing controls, confirmed gaps, conditional future risks, and false positives. Do not claim compliance; map only concrete technical evidence relevant to privacy, GDPR, or SOC 2 programs.
 
 Do not modify code during a review unless the user explicitly asks for fixes in a separate step.

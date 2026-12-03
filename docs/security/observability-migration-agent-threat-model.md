@@ -1,4 +1,4 @@
-# Cisco Innovation observability migration threat model
+# Observability Migration Agent threat model
 
 ## Executive summary
 

@@ -1,4 +1,4 @@
-# Contributing to cisco-innovation
+# Contributing to Observability Migration Agent
 
 Thanks for your interest in improving this project. This guide explains how to report
 problems, propose changes, and get a pull request merged.
@@ -26,7 +26,7 @@ changes you only need:
 - `make` (optional; every target wraps a plain script)
 
 ```bash
-git clone <repository-url> && cd cisco-innovation
+git clone https://github.com/SoftServeInc/datadog_migration_agent.git && cd datadog_migration_agent
 cp .env.example .env        # only needed to deploy the demo or run live migrations
 make test                   # Python test suite
 make check                  # bash syntax check + shellcheck

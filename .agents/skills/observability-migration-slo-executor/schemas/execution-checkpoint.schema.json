@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cisco-innovation.local/schemas/slo-execution-checkpoint.schema.json",
+  "$id": "https://observability-migration-agent.local/schemas/slo-execution-checkpoint.schema.json",
   "title": "SLO execution checkpoint",
   "type": "object",
   "additionalProperties": false,
