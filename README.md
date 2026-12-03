@@ -1,20 +1,70 @@
-# cisco-innovation
+# Observability Migration Agent
 
-One command turns a laptop or an EC2 box into a running
-[OpenTelemetry Demo](https://github.com/open-telemetry/opentelemetry-demo) on Kubernetes,
-instrumented end to end by an OpenTelemetry Collector that fans the same telemetry
-out to **Datadog**, **Splunk Observability Cloud**, **Splunk Enterprise** and
-**Splunk Agent Observability** — with load and random error injection already running.
+An open-source, AI-assisted framework for planning and carrying out governed migrations
+from Datadog to Splunk Observability Cloud. It discovers Datadog configuration, prepares
+a privacy-conscious inventory and migration plan, then applies changes only after the
+required review and approval.
+
+## Install the Codex plugin
+
+Requirements: Codex desktop with plugin and MCP tool confirmations enabled, the Codex CLI
+available in `PATH`, Python 3, and network access to the configured Datadog and Splunk endpoints.
 
 ```bash
-git clone https://github.com/GH-25091/cisco-innovation && cd cisco-innovation
-cp .env.example .env      # fill in the destinations you have credentials for
-./run.sh
+git clone https://github.com/SoftServeInc/datadog_migration_agent.git
+cd datadog_migration_agent
+codex plugin marketplace add .
+codex plugin add observability-migration@observability-migration-agent
+codex plugin list
 ```
 
-The demo deployment uses upstream, officially maintained charts. The repository also
-contains local Codex skills and deterministic Python cores for discovering, previewing,
-executing, and validating governed Datadog-to-Splunk migrations.
+Restart Codex after installation, then open a **new chat** in the customer project.
+
+## Configure a customer project
+
+Create a private working directory for the migration and put the provider credentials in
+its `.env` file. Do not put customer credentials in this repository or in the optional
+telemetry demo's `.env.example`.
+
+```dotenv
+DD_API_KEY="..."
+DD_APP_KEY="..."
+DD_SITE="datadoghq.com"
+
+SPLUNK_O11Y_REALM="us1"
+SPLUNK_O11Y_ACCESS_TOKEN="..."
+# Optional: pin the expected organization.
+SPLUNK_O11Y_ORG_ID="..."
+```
+
+Open that working directory in Codex and start a new chat with the
+`$observability-migration-orchestrator` skill. For example:
+
+```text
+Use $observability-migration-orchestrator to assess my Datadog configuration and prepare
+a migration plan for Splunk Observability Cloud. Show me the plan before applying changes.
+```
+
+The agent starts with read-only discovery and presents the migration plan for review before
+any target changes. See the [installation and usage guide](docs/How-to-install&use-codex-migration-plugin.md)
+for the full workflow, configuration options, and expected behavior.
+
+## Optional: run the telemetry demo
+
+This repository also includes a local Kubernetes demo that sends OpenTelemetry Demo
+traffic to Datadog, Splunk Observability Cloud, Splunk Enterprise, and Splunk Agent
+Observability. You do not need to deploy the demo to install or use the migration plugin.
+
+The demo uses upstream, officially maintained charts. One Helm release runs the demo,
+collector, continuous load, and random error injection. The collector fans telemetry out
+to each configured backend.
+
+From the repository root, copy the demo settings and start it:
+
+```bash
+cp .env.example .env      # set destinations and credentials only if you want to send telemetry
+./run.sh
+```
 
 | Piece | Source | Pinned in |
 |---|---|---|
@@ -86,7 +136,7 @@ Terraform apply and Git publishing remain deliberately unimplemented.
 - [Migration postmortem](docs/architecture/OBSERVABILITY-MIGRATION-POSTMORTEM.md)
 - [Unified execution bundle decision](docs/architecture/ADR-004-unified-execution-bundle.md)
 - [Security and privacy guide](docs/security/SECURITY-PRIVACY.md)
-- [Repository threat model](docs/security/cisco-innovation-threat-model.md)
+- [Repository threat model](docs/security/observability-migration-agent-threat-model.md)
 
 ## What goes where
 

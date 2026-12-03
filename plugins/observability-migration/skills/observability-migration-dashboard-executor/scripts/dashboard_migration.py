@@ -430,7 +430,7 @@ class SplunkClient:
         body = None if payload is None else json.dumps(payload, separators=(",", ":")).encode()
         req = request.Request(url, data=body, method=method, headers={
             "Accept": "application/json", "Content-Type": "application/json",
-            "X-SF-TOKEN": self.token, "User-Agent": "cisco-innovation-dashboard-executor/1.0",
+            "X-SF-TOKEN": self.token, "User-Agent": "observability-migration-agent-dashboard-executor/1.0",
         })
         try:
             with self.opener.open(req, timeout=self.timeout) as response:

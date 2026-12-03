@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:cisco-innovation:observability:migration-plan:1.1",
+  "$id": "urn:observability-migration-agent:observability:migration-plan:1.1",
   "title": "Non-executable observability migration plan",
   "type": "object",
   "additionalProperties": false,

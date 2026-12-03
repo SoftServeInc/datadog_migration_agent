@@ -11,7 +11,7 @@ dashboard, and assessment skills are internal adapters and should not be invoked
 
 ## Requirements
 
-- Codex desktop app with plugin and native MCP tool confirmations.
+- Codex desktop app with plugin and native MCP tool confirmations, plus the Codex CLI in `PATH`.
 - Python 3.
 - Network access to the configured Datadog and Splunk endpoints.
 - A customer project containing a local `.env` file.
@@ -19,6 +19,20 @@ dashboard, and assessment skills are internal adapters and should not be invoked
 
 Keep credentials outside the plugin. Never add `.env`, API keys, tokens, raw inventories, or
 `.migration-work/` to the plugin archive or source control.
+
+## Install from GitHub
+
+Clone this repository, register its local marketplace, and install the plugin:
+
+```bash
+git clone https://github.com/SoftServeInc/datadog_migration_agent.git
+cd datadog_migration_agent
+codex plugin marketplace add .
+codex plugin add observability-migration@observability-migration-agent
+codex plugin list
+```
+
+Restart Codex after installation, then open a new chat in the customer project.
 
 ## Verify the local installation
 
@@ -45,16 +59,16 @@ Transfer the archive through an approved private channel. On the destination com
 to a dedicated directory:
 
 ```bash
-mkdir -p "$HOME/cisco-innovation-plugin"
+mkdir -p "$HOME/observability-migration-agent-plugin"
 tar -xzf observability-migration-marketplace.tgz \
-  -C "$HOME/cisco-innovation-plugin"
+  -C "$HOME/observability-migration-agent-plugin"
 ```
 
 Register that local marketplace, install the plugin, and verify it:
 
 ```bash
-codex plugin marketplace add "$HOME/cisco-innovation-plugin"
-codex plugin add observability-migration@cisco-innovation
+codex plugin marketplace add "$HOME/observability-migration-agent-plugin"
+codex plugin add observability-migration@observability-migration-agent
 codex plugin list
 ```
 
@@ -97,7 +111,7 @@ The orchestrator automatically handles discovery, compatibility analysis, naming
 dependency ordering, internal batching, retries, checkpoints, API read-back, dashboard browser
 inspection, and final reporting. Internal phases and waves are not customer commands.
 
-Selecting `Observability Migration` from the plugin picker is also sufficient. With a valid `.env`
+Selecting `Observability Migration Agent` from the plugin picker is also sufficient. With a valid `.env`
 in the workspace root, the plugin defaults to Datadog as source, Splunk Observability Cloud as
 target, full accessible scope, and the organization returned by authenticated Splunk access. It
 starts read-only discovery immediately instead of displaying a setup questionnaire.
@@ -152,7 +166,7 @@ order, and report zero remaining session-owned resources.
 ### The skill is not available
 
 1. Run `codex plugin list`.
-2. Confirm `observability-migration@cisco-innovation` is `installed, enabled`.
+2. Confirm `observability-migration@observability-migration-agent` is `installed, enabled`.
 3. Restart Codex.
 4. Start a new chat.
 

@@ -23,8 +23,8 @@ source "$(dirname "${BASH_SOURCE[0]}")/verify-mcp.sh"
 
 # Everything this script manages in a shared file lives between these markers,
 # so a re-run replaces its own output and leaves the user's config untouched.
-MARK_START="# >>> cisco-innovation MCP servers — managed by scripts/render-codex-mcp.sh >>>"
-MARK_END="# <<< cisco-innovation MCP servers <<<"
+MARK_START="# >>> observability-migration-agent MCP servers — managed by scripts/render-codex-mcp.sh >>>"
+MARK_END="# <<< observability-migration-agent MCP servers <<<"
 
 CODEX_CONFIG_HOME="${CODEX_HOME:-${HOME}/.codex}"
 PROJECT_CONFIG="${REPO_ROOT}/.codex/config.toml"

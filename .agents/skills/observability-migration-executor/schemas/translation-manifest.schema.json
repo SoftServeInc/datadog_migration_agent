@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cisco-innovation.local/schemas/translation-manifest.schema.json",
+  "$id": "https://observability-migration-agent.local/schemas/translation-manifest.schema.json",
   "title": "Sealed Splunk translation manifest",
   "type": "object",
   "additionalProperties": false,

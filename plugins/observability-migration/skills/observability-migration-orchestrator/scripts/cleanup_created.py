@@ -82,7 +82,7 @@ class ResourceClient:
             headers={
                 "Accept": "application/json", "Content-Type": "application/json",
                 "X-SF-TOKEN": self.token,
-                "User-Agent": "cisco-innovation-cleanup/1.0",
+                "User-Agent": "observability-migration-agent-cleanup/1.0",
             },
         )
         try:

@@ -103,7 +103,7 @@ class SplunkDetectorClient:
                     "Accept": "application/json",
                     "Content-Type": "application/json",
                     "X-SF-TOKEN": self.token,
-                    "User-Agent": "cisco-innovation-migration-executor/1.0",
+                    "User-Agent": "observability-migration-agent-migration-executor/1.0",
                 },
             )
             try:

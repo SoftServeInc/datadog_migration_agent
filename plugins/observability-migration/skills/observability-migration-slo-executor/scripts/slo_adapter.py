@@ -79,7 +79,7 @@ class SplunkSloClient:
                 headers={
                     "Accept": "application/json", "Content-Type": "application/json",
                     "X-SF-TOKEN": self.token,
-                    "User-Agent": "cisco-innovation-slo-executor/1.0",
+                    "User-Agent": "observability-migration-agent-slo-executor/1.0",
                 },
             )
             try:
